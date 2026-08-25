@@ -6,7 +6,7 @@
 
 ### `Koustav Manna`
 Third-year Mechanical Engineer who ships software. I build ML systems end-to-end —  
-from **Verity** (catching LLM hallucinations) to **Penny** (agentic finance) to production CV pipelines.
+from **Verity** (ML model deployment pipeline) to **Penny** (agentic finance) to production CV pipelines.
 
 <br/>
 
