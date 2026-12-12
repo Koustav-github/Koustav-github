@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main, master]
-    paths: [README.md, .github/workflows/profile-3d.yml]
+    paths: [README.md, .github/workflows/profile-3d.yml, .github/profile-3d-settings.json]
 
 jobs:
   build:
@@ -20,6 +20,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d-settings.json
       - name: Commit & Push
         run: |
           git config user.name github-actions

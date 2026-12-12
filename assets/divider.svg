@@ -1,11 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" fill="none">
-<style>
-text{font-family:'JetBrains Mono','Fira Code','SF Mono',SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace;}
-.sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,system-ui,Helvetica,Arial,sans-serif;}
-.run{stroke-dasharray:.12 1;stroke-dashoffset:.12;animation:run 4s cubic-bezier(.6,0,.4,1) infinite}
-@keyframes run{to{stroke-dashoffset:-1}}
-.dm{transform-box:fill-box;transform-origin:center;animation:dm 4s linear infinite}
-@keyframes dm{to{transform:rotate(360deg)}}
-</style>
-<defs><linearGradient id="dv" x1="0" x2="1200" y1="0" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#00E599" stop-opacity="0"/><stop offset=".5" stop-color="#00E599" stop-opacity=".5"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></linearGradient><filter id="dg" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><path d="M20 14H1180" stroke="url(#dv)" stroke-width="1"/><path class="run" d="M20 14H1180" pathLength="1" stroke="#00E599" stroke-width="2.5" stroke-linecap="round" filter="url(#dg)"/><rect class="dm" x="595.0" y="9" width="10" height="10" fill="#0a0e14" stroke="#00E599" stroke-width="1.5"/>
+<path d="M40 14H580M620 14H1160" stroke="#C8A96A" stroke-opacity=".3"/>
+<path d="M600 8L606 14L600 20L594 14Z" stroke="#C8A96A" stroke-opacity=".8"/>
+<circle cx="584" cy="14" r="1.5" fill="#C8A96A" fill-opacity=".6"/><circle cx="616" cy="14" r="1.5" fill="#C8A96A" fill-opacity=".6"/>
 </svg>

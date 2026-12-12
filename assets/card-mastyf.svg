@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" fill="none">
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SF Mono',SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace;}
+.sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,system-ui,Helvetica,Arial,sans-serif;}
+.vf{stroke-dasharray:14 200;stroke-dashoffset:14;animation:vf 2.8s linear infinite both}
+@keyframes vf{0%{stroke-dashoffset:14}70%,100%{stroke-dashoffset:-100}}
+.vb{stroke-dasharray:14 200;stroke-dashoffset:14;animation:vb 2.8s linear infinite both}
+@keyframes vb{0%{stroke-dashoffset:14;opacity:1}45%{stroke-dashoffset:-92;opacity:1}60%,100%{stroke-dashoffset:-92;opacity:0}}
+.x{animation:x 2.8s infinite both}
+@keyframes x{0%,35%{opacity:.3}45%,65%{opacity:1}80%,100%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="clmf"><rect x=".75" y=".75" width="1198.5" height="238.5" rx="16"/></clipPath>
+<radialGradient id="mfg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(900 124) scale(260 160)">
+<stop stop-color="#C8A96A" stop-opacity=".09"/><stop offset="1" stop-color="#C8A96A" stop-opacity="0"/></radialGradient></defs>
+<rect x=".75" y=".75" width="1198.5" height="238.5" rx="16" fill="#0E1726"/>
+<g clip-path="url(#clmf)"><rect width="5" height="240" fill="#C8A96A"/><rect x="680" width="520" height="240" fill="url(#mfg)"/></g>
+<path d="M680 24V216" stroke="#26344F" stroke-dasharray="2 4"/>
+<text class="sans" x="30" y="58" font-size="30" font-weight="800" fill="#EFE7D6">mastyf.ai</text>
+<text x="30" y="86" font-size="14" fill="#C8A96A">open-source firewall that checks every AI agent tool call before it runs</text>
+<rect x="30.0" y="104" width="41.6" height="25" rx="6" fill="#F7F1E4" fill-opacity=".04" stroke="#26344F"/><text x="40.0" y="121" font-size="12" fill="#EFE7D6">MCP</text><rect x="79.6" y="104" width="106.4" height="25" rx="6" fill="#F7F1E4" fill-opacity=".04" stroke="#26344F"/><text x="89.6" y="121" font-size="12" fill="#EFE7D6">policy rules</text><rect x="194.0" y="104" width="92.0" height="25" rx="6" fill="#F7F1E4" fill-opacity=".04" stroke="#26344F"/><text x="204.0" y="121" font-size="12" fill="#EFE7D6">Threat Lab</text><rect x="294.0" y="104" width="120.8" height="25" rx="6" fill="#F7F1E4" fill-opacity=".04" stroke="#26344F"/><text x="304.0" y="121" font-size="12" fill="#EFE7D6">Security Swarm</text><rect x="422.8" y="104" width="106.4" height="25" rx="6" fill="#F7F1E4" fill-opacity=".04" stroke="#26344F"/><text x="432.8" y="121" font-size="12" fill="#EFE7D6">runs locally</text>
+<text x="30" y="168" font-size="20" font-weight="700" fill="#C8A96A">287 / 287</text><text x="30" y="186" font-size="11" fill="#8C96AA">corpus attacks blocked, free rules</text><text x="260" y="168" font-size="20" font-weight="700" fill="#C8A96A">~1.5 ms</text><text x="260" y="186" font-size="11" fill="#8C96AA">per rule check</text><text x="490" y="168" font-size="20" font-weight="700" fill="#C8A96A">0 bytes</text><text x="490" y="186" font-size="11" fill="#8C96AA">reach a blocked tool</text>
+<text x="30" y="218" font-size="12" fill="#8C96AA">AI security intern · MCP agent security · red-teaming · TypeScript · AGPL-3.0</text>
+<path d="M758 124 C826 124 812 64 884 64" stroke="#EFE7D6" stroke-opacity=".16" stroke-width="2"/><path d="M906 64H1010" stroke="#C8A96A" stroke-opacity=".22" stroke-width="2"/><path class="vf" style="animation-delay:0.00s" d="M758 124 C826 124 812 64 884 64 H1010" pathLength="100" stroke="#C8A96A" stroke-width="2.5" stroke-linecap="round"/><circle cx="1022" cy="64" r="9" fill="#0E1726" stroke="#C8A96A" stroke-width="1.5"/><path d="M1017.5 64l3 3 5.5-6" stroke="#C8A96A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><text x="1040" y="68" font-size="13" fill="#EFE7D6">read_file</text><path d="M758 124 C826 124 812 104 884 104" stroke="#EFE7D6" stroke-opacity=".16" stroke-width="2"/><path d="M906 104H1010" stroke="#C8A96A" stroke-opacity=".22" stroke-width="2"/><path class="vf" style="animation-delay:0.35s" d="M758 124 C826 124 812 104 884 104 H1010" pathLength="100" stroke="#C8A96A" stroke-width="2.5" stroke-linecap="round"/><circle cx="1022" cy="104" r="9" fill="#0E1726" stroke="#C8A96A" stroke-width="1.5"/><path d="M1017.5 104l3 3 5.5-6" stroke="#C8A96A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><text x="1040" y="108" font-size="13" fill="#EFE7D6">git push</text><path d="M758 124 C826 124 812 144 884 144" stroke="#EFE7D6" stroke-opacity=".16" stroke-width="2"/><path class="vb" style="animation-delay:0.70s" d="M758 124 C826 124 812 144 884 144" pathLength="100" stroke="#EFE7D6" stroke-width="2.5" stroke-linecap="round"/><g class="x" style="animation-delay:0.70s" stroke="#EFE7D6" stroke-width="1.8" stroke-linecap="round"><path d="M917 138l12 12M929 138l-12 12"/></g><text x="1040" y="148" font-size="13" fill="#8C96AA" text-decoration="line-through">rm -rf ~</text><text x="1170" y="148" text-anchor="end" font-size="11" fill="#8C96AA">stopped</text><path d="M758 124 C826 124 812 184 884 184" stroke="#EFE7D6" stroke-opacity=".16" stroke-width="2"/><path class="vb" style="animation-delay:1.05s" d="M758 124 C826 124 812 184 884 184" pathLength="100" stroke="#EFE7D6" stroke-width="2.5" stroke-linecap="round"/><g class="x" style="animation-delay:1.05s" stroke="#EFE7D6" stroke-width="1.8" stroke-linecap="round"><path d="M917 178l12 12M929 178l-12 12"/></g><text x="1040" y="188" font-size="13" fill="#8C96AA" text-decoration="line-through">upload .env</text><text x="1170" y="188" text-anchor="end" font-size="11" fill="#8C96AA">stopped</text>
+<circle cx="736" cy="124" r="22" fill="#15213A" stroke="#EFE7D6" stroke-opacity=".7" stroke-width="1.5"/>
+<text x="736" y="127.5" text-anchor="middle" font-size="10" fill="#EFE7D6">agent</text>
+<rect x="890" y="40" width="22" height="168" rx="11" fill="#15213A" stroke="#C8A96A" stroke-width="1.6"/>
+<text x="901" y="30" text-anchor="middle" font-size="11" fill="#C8A96A">mastyf</text>
+<text x="901" y="226" text-anchor="middle" font-size="10" fill="#8C96AA">checkpoint</text>
+<rect x=".75" y=".75" width="1198.5" height="238.5" rx="16" stroke="#C8A96A" stroke-opacity=".35" stroke-width="1.5"/>
+</svg>
