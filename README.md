@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://koustav-manna.dev"><img src="https://img.shields.io/badge/koustav--manna.dev-0a0e14?style=for-the-badge&logo=vercel&logoColor=00E599" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/koustav-m"><img src="https://img.shields.io/badge/linkedin-0a0e14?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" /></a>
-  <a href="mailto:koustaviitjee@gmail.com"><img src="https://img.shields.io/badge/email-0a0e14?style=for-the-badge&logo=gmail&logoColor=FF3D81" alt="Email" /></a>
-  <a href="https://x.com/KoustavMan51112"><img src="https://img.shields.io/badge/x.com-0a0e14?style=for-the-badge&logo=x&logoColor=E6EDF3" alt="X" /></a>
+  <a href="https://koustav-manna.dev"><img src="https://img.shields.io/badge/koustav--manna.dev-0E1726?style=for-the-badge&logo=vercel&logoColor=C8A96A" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/koustav-m"><img src="https://img.shields.io/badge/linkedin-0E1726?style=for-the-badge&logo=linkedin&logoColor=C8A96A" alt="LinkedIn" /></a>
+  <a href="mailto:koustaviitjee@gmail.com"><img src="https://img.shields.io/badge/email-0E1726?style=for-the-badge&logo=gmail&logoColor=C8A96A" alt="Email" /></a>
+  <a href="https://x.com/KoustavMan51112"><img src="https://img.shields.io/badge/x.com-0E1726?style=for-the-badge&logo=x&logoColor=C8A96A" alt="X" /></a>
 </p>
 
 <img src="./assets/divider.svg" width="100%" />
