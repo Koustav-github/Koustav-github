@@ -1,44 +1,117 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.svg" />
-  <img src="./assets/name-light.svg" width="440" alt="Koustav Manna" />
-</picture>
+<!--
+  hey, source reader 👋
+  every animation on this page is hand-written SVG. no gifs, no scripts, no third-party widgets.
+  if you're the kind of person who opens the raw README, we should talk: koustaviitjee@gmail.com
+-->
 
-I train and ship deep learning models. Most of my work is on AI agents: what they are allowed to do, how to test them, and how to catch them when they go wrong.
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Koustav Manna: I build deep learning models, LLM evals and guardrails, secure AI agents, ML systems that ship" />
+</p>
 
-I'm in my third year of mechanical engineering at Jadavpur University, Kolkata, and an AI intern at mastyf.ai.
+<p align="center">
+  <a href="https://koustav-manna.dev"><img src="https://img.shields.io/badge/koustav--manna.dev-0E1726?style=for-the-badge&logo=vercel&logoColor=C8A96A" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/koustav-m"><img src="https://img.shields.io/badge/linkedin-0E1726?style=for-the-badge&logo=linkedin&logoColor=C8A96A" alt="LinkedIn" /></a>
+  <a href="mailto:koustaviitjee@gmail.com"><img src="https://img.shields.io/badge/email-0E1726?style=for-the-badge&logo=gmail&logoColor=C8A96A" alt="Email" /></a>
+  <a href="https://x.com/KoustavMan51112"><img src="https://img.shields.io/badge/x.com-0E1726?style=for-the-badge&logo=x&logoColor=C8A96A" alt="X" /></a>
+</p>
 
-[koustav-manna.dev](https://koustav-manna.dev) · [LinkedIn](https://linkedin.com/in/koustav-m) · [X](https://x.com/KoustavMan51112) · [Email](mailto:koustaviitjee@gmail.com)
+<img src="./assets/divider.svg" width="100%" />
 
-## Now
+<p align="center">
+  <img src="./assets/neofetch.svg" width="100%" alt="neofetch-style profile: Mechanical Engineering at Jadavpur, kernel PyTorch, shell LLMOps and AI security" />
+</p>
 
-- At mastyf.ai I work on MCP agent security, swarm analysis, red-teaming and the backend re-architecture. I built Protocol X, a 421M-parameter encoder that screens every agent tool call in production ([how it was tested](https://koustav-manna.dev/ai-ml/protocol-x)).
-- Fine-tuning a tool-use LLM against checks that can be verified: supervised fine-tuning, then rejection sampling, then GRPO.
-- Building Codevid, a GitHub App that turns a repo into an explainer video.
+### `> cat now.diff`
 
-## Projects
+```diff
++ interning @ Mastyf AI: MCP agent security, swarm analysis, red-teaming, backend re-architecture
++ fine-tuning a tool-use LLM against verifiable checks: SFT → rejection sampling → GRPO
++ building Codevid: drop in a repo, get an explainer video (GitHub App)
+- prompt-engineering my way out of hard problems
+```
 
-**[mastyf.ai](https://github.com/Koustav-github/mastyf.ai)** is an open-source firewall that checks every AI agent tool call before it runs. Its policy rules blocked all 287 attacks in its test corpus, a rule check takes about 1.5 ms, and a blocked call never reaches the tool. It runs locally. TypeScript, AGPL-3.0.
+### `> python experiments.py`
 
-**[Verity](https://github.com/Koustav-github/Verity)** detects hallucinations by combining embedding similarity, NLI and RAGAS into one probability. It ships with a monitored deployment pipeline (Prometheus, Grafana, Evidently). PyTorch, Hugging Face.
+<p align="center">
+  <img src="./assets/redteam.svg" width="49%" alt="Red-team log: agent guardrails blocking prompt injection, MCP tool poisoning, data exfiltration and privilege escalation probes" />
+  <img src="./assets/loss.svg" width="49%" alt="Animated training and validation loss curves converging" />
+</p>
 
-**[FreshlyFishy](https://github.com/Koustav-github/Fish-Freshness)** tells whether a fish is fresh from a photo. YOLOv8 first checks that there is a fish at all, then EfficientNetV2-S, trained on 22,000 images, makes the call and shows what it looked at: 93.8 mAP@50, 94.4% accuracy, 10× faster, served with ONNX on AWS Lambda. Finalist at Hackforge.
+<img src="./assets/divider.svg" width="100%" />
 
-Older: [Penny](https://github.com/Koustav-github/Penny), a stateful financial agent on LangGraph, and [Sieve](https://github.com/Koustav-github/sieve), a need-to-know message router built for the Caspian Buildathon.
+### `> ls ./projects`
 
-## Open source
+<p align="center">
+  <a href="https://github.com/Koustav-github/Verity"><img src="./assets/card-verity.svg" width="49%" alt="Verity: ensemble hallucination detection" /></a>
+  <a href="https://github.com/Koustav-github/Fish-Freshness"><img src="./assets/card-freshlyfishy.svg" width="49%" alt="FreshlyFishy: two-stage CV pipeline" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Koustav-github/mastyf.ai"><img src="./assets/card-mastyf.svg" width="98.5%" alt="mastyf.ai: open-source firewall that checks every AI agent tool call before it runs" /></a>
+</p>
 
-More than 50 pull requests merged. Three I'd point to:
+<details>
+<summary><b><code>+ 2 more in ./projects/archive</code></b> (click)</summary>
+<br/>
 
-- [mlflow/mlflow #25135](https://github.com/mlflow/mlflow/pull/25135): auto-tracing was silently switched off during `mlflow.evaluate` for about 30 integrated libraries. The cause was a late-binding closure and state that leaked at teardown.
-- [confident-ai/deepeval #3049](https://github.com/confident-ai/deepeval/pull/3049): CSV datasets were corrupted on load without an error, which skewed RAG metrics.
-- [future-agi/future-agi #2793](https://github.com/future-agi/future-agi/pull/2793): a `FieldError` broke the cell lookup in auto-annotation. I also reported a way around the PII redaction in their OpenTelemetry instrumentation, privately.
+| | |
+|---|---|
+| **[Penny](https://github.com/Koustav-github/Penny)** | Stateful financial agent on LangGraph. Eval set and baseline comparison in progress. |
+| **[Sieve](https://github.com/Koustav-github/sieve)** | Need-to-know communication router: a nine-stage pipeline, classification cascade and information-barrier graph. Built for the Caspian Buildathon. |
 
-## Tools I use
+</details>
 
-PyTorch, TensorFlow and Keras, Hugging Face, scikit-learn, XGBoost, OpenCV and YOLOv8 for models. LangGraph, MCP, DeepEval, RAGAS, Evidently and OpenTelemetry for agents and evals. MLflow, TensorBoard, ONNX, FastAPI, AWS, Prometheus and Grafana to ship them. Also C and C++, Next.js, Linux and Git.
+<img src="./assets/divider.svg" width="100%" />
 
-## Competitions
+### `> git log --merges --author=koustav`
 
-- Finalist at Hackforge, Double Slash, Snap Syntax and Epochalypse
-- Amazon ML Challenge 2026, Flipkart GRiD 8.0 (AI Engineering), Smart India Hackathon
-- GirlScript Summer of Code 2026
+<p align="center">
+  <img src="./assets/oss.svg" width="100%" alt="Git graph of merged pull requests into MLflow, DeepEval and future-agi" />
+</p>
+
+- **[mlflow/mlflow #25135](https://github.com/mlflow/mlflow/pull/25135)**: auto-tracing was silently disabled during `mlflow.evaluate` across ~30 integrated libraries. Fixed a late-binding closure bug and a teardown state leak.
+- **[confident-ai/deepeval #3049](https://github.com/confident-ai/deepeval/pull/3049)**: silent CSV dataset corruption that skewed RAG metrics.
+- **[future-agi/future-agi #2793](https://github.com/future-agi/future-agi/pull/2793)**: a `FieldError` broke the Cell lookup in auto-annotation. Also responsibly disclosed a PII-redaction bypass in their OTel instrumentation.
+
+### `> pip list --orbit`
+
+<p align="center">
+  <img src="./assets/orbit.svg" width="100%" alt="Tech stack orbiting a gradient core: ML and DL frameworks, LLMOps and AI security tools, and MLOps tooling" />
+</p>
+
+### `> contributions --render=3d`
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-navy-gold.svg" width="100%" alt="3D contribution graph" />
+</p>
+
+### `> cat achievements.log`
+
+```
+[hackathons]  finalist: Hackforge · Double Slash · Snap Syntax · Epochalypse
+[challenges]  Amazon ML Challenge 2026 · Flipkart GRiD 8.0 (AI Eng) · Smart India Hackathon
+[community]   GirlScript Summer of Code 2026
+```
+
+<details>
+<summary><code>🥚 do not click</code></summary>
+<br/>
+
+```python
+while alive:
+    loss = expectations - reality
+    loss.backward()          # painful, but informative
+    koustav.step()           # lr = chai
+    koustav.zero_grad()      # new day, new gradients
+```
+
+</details>
+
+<br/>
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="thanks for scrolling" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Koustav-github&label=forward%20passes&color=C8A96A&style=flat-square" alt="profile views" />
+</p>
