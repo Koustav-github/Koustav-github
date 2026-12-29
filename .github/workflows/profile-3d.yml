@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main, master]
-    paths: [README.md, .github/workflows/profile-3d.yml, .github/profile-3d-settings.json]
+    paths: [README.md, .github/workflows/profile-3d.yml, .github/profile-3d-settings.json, .github/scripts/finish-3d.py]
 
 jobs:
   build:
@@ -21,6 +21,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: .github/profile-3d-settings.json
+      - name: Light the graph (metal, haze, a beam of light)
+        run: python3 .github/scripts/finish-3d.py profile-3d-contrib/profile-navy-gold.svg
       - name: Commit & Push
         run: |
           git config user.name github-actions
