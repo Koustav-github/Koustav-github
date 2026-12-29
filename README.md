@@ -1,7 +1,6 @@
 <!--
-  hey, source reader 👋
-  every animation on this page is hand-written SVG. no gifs, no scripts, no third-party widgets.
-  if you're the kind of person who opens the raw README, we should talk: koustaviitjee@gmail.com
+  Every animation on this page is SVG I wrote by hand: no GIFs, scripts or widgets.
+  If you read the source of READMEs, say hi: koustaviitjee@gmail.com
 -->
 
 <p align="center">
@@ -27,7 +26,7 @@
 + interning @ Mastyf AI: MCP agent security, swarm analysis, red-teaming, backend re-architecture
 + fine-tuning a tool-use LLM against verifiable checks: SFT → rejection sampling → GRPO
 + building Codevid: drop in a repo, get an explainer video (GitHub App)
-- prompt-engineering my way out of hard problems
+- rewording the prompt until the demo works
 ```
 
 ### `> python experiments.py`
@@ -50,13 +49,13 @@
 </p>
 
 <details>
-<summary><b><code>+ 2 more in ./projects/archive</code></b> (click)</summary>
+<summary><b><code>+ 2 more in ./projects/archive</code></b></summary>
 <br/>
 
 | | |
 |---|---|
-| **[Penny](https://github.com/Koustav-github/Penny)** | Stateful financial agent on LangGraph. Eval set and baseline comparison in progress. |
-| **[Sieve](https://github.com/Koustav-github/sieve)** | Need-to-know communication router: a nine-stage pipeline, classification cascade and information-barrier graph. Built for the Caspian Buildathon. |
+| **[Penny](https://github.com/Koustav-github/Penny)** | A financial agent on LangGraph that remembers state between turns. Its eval set and a baseline comparison are in progress. |
+| **[Sieve](https://github.com/Koustav-github/sieve)** | Sends each message only to the people who need to know it, through a nine-stage pipeline with an information-barrier graph. Built for the Caspian Buildathon. |
 
 </details>
 
@@ -99,7 +98,7 @@
 ```python
 while alive:
     loss = expectations - reality
-    loss.backward()          # painful, but informative
+    loss.backward()          # painful, but it points somewhere
     koustav.step()           # lr = chai
     koustav.zero_grad()      # new day, new gradients
 ```
